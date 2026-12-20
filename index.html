@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SYSTEM // ACCESS</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ФОНОВОЕ СЕРДЦЕ + СВЕЧЕНИЕ (сердцебиение) -->
+  <div class="bg-heart-wrap">
+    <svg class="bg-heart" viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5
+               2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09
+               C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5
+               c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+    </svg>
+  </div>
+  <div class="bg-glow"></div>
+
+  <!-- ТЕРМИНАЛ (текст поверх фона) -->
+  <div class="terminal" id="terminal">
+
+    <div class="prompt">init secure session --auth=required --timeout=1206s</div>
+
+    <div class="leet">70U KN0W TH3 P4SSW0RD WR1T3 1T R1GHT N0W PL34SE.</div>
+
+    <div class="timer-wrap">
+      <div class="timer-label">TIME REMAINING</div>
+      <div class="timer" id="timer">20:06</div>
+    </div>
+
+    <div class="title">WR1T3 P4SSW0RD</div>
+
+    <form id="passForm" autocomplete="off">
+      <div class="input-row" id="inputRow">
+        <span class="caret">&gt;</span>
+        <input type="password" id="password" placeholder="ENTER ACCESS CODE" maxlength="16" autofocus />
+      </div>
+      <button type="submit">SUBMIT</button>
+      <div class="status" id="status"></div>
+    </form>
+
+    <div class="footer">// encrypted transmission ends here //</div>
+
+  </div>
+
+  <!-- ОВЕРЛЕЙ -->
+  <div class="overlay" id="overlay">
+    <div class="overlay-content">
+      <h1 id="overlayTitle">ACCESS GRANTED</h1>
+      <p id="overlayText">// channel unlocked //</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
